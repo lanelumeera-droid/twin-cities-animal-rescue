@@ -1,0 +1,415 @@
+/* Twin Cities Animal Rescue */
+/* Touchstone 3: Visual Design and Responsive Layout */
+
+/* Color Palette */
+:root {
+    --forest-green: #244C3B;
+    --cream: #F6F3EB;
+    --white: #FFFFFF;
+    --charcoal: #26332D;
+}
+
+/* General Styling */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: var(--cream);
+    color: var(--charcoal);
+    font-size: 16px;
+    line-height: 1.6;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* Header */
+header {
+    background-color: var(--forest-green);
+    color: var(--white);
+    padding: 25px 20px;
+    text-align: center;
+}
+
+/* Heading Hierarchy */
+h1 {
+    font-size: 2rem;
+    line-height: 1.2;
+    margin: 15px 0;
+    text-align: center;
+}
+
+h2 {
+    color: var(--forest-green);
+    font-size: 1.7rem;
+    margin-top: 0;
+    margin-bottom: 15px;
+}
+
+h3 {
+    color: var(--forest-green);
+    font-size: 1.3rem;
+    margin-bottom: 10px;
+}
+
+p {
+    margin-bottom: 15px;
+}
+
+/* Navigation and Flexbox */
+nav {
+    background-color: var(--forest-green);
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+}
+
+nav a {
+    color: var(--white);
+    text-decoration: none;
+    font-weight: bold;
+    padding: 10px 15px;
+    border-radius: 5px;
+    display: block;
+}
+
+nav a:hover,
+nav a:focus-visible {
+    background-color: var(--cream);
+    color: var(--forest-green);
+}
+
+/* Main Content */
+main {
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 20px;
+    flex: 1;
+}
+
+/* Content Sections */
+section {
+    background-color: var(--white);
+    padding: 20px;
+    margin: 20px auto;
+    border-radius: 10px;
+    border: 1px solid var(--forest-green);
+    width: 100%;
+    max-width: 1060px;
+}
+
+/* Homepage Content */
+body > h2,
+body > p {
+    width: calc(100% - 40px);
+    max-width: 1060px;
+    margin: 15px auto;
+}
+
+body > section {
+    width: calc(100% - 40px);
+}
+
+/* General Links */
+a {
+    color: var(--forest-green);
+    font-weight: bold;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* Image Styling */
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 15px auto;
+    border-radius: 8px;
+}
+
+/* Responsive Images */
+picture {
+    display: block;
+    width: 100%;
+    max-width: 1100px;
+    padding: 15px;
+    margin: 0 auto;
+}
+
+picture img {
+    width: 100%;
+    height: auto;
+}
+
+/* Figure and Caption */
+figure {
+    margin: 20px auto;
+    text-align: center;
+}
+
+figcaption {
+    color: var(--charcoal);
+    font-size: 0.95rem;
+    font-style: italic;
+    margin-top: 10px;
+}
+
+/* Featured Animal */
+#featured-animal {
+    text-align: center;
+}
+
+.animal {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+
+.animal img {
+    max-width: 300px;
+    width: 100%;
+}
+
+/* Lists */
+main ul,
+main ol {
+    padding-left: 25px;
+}
+
+main li {
+    margin-bottom: 8px;
+}
+
+/* Contact Form */
+form {
+    width: 100%;
+    max-width: 700px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: var(--cream);
+    border-radius: 10px;
+}
+
+/* Fieldset and Legend */
+fieldset {
+    border: 2px solid var(--forest-green);
+    border-radius: 8px;
+    padding: 15px;
+    min-width: 0;
+}
+
+legend {
+    color: var(--forest-green);
+    font-weight: bold;
+    font-size: 1.2rem;
+    padding: 0 10px;
+}
+
+/* Form Labels */
+label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 5px;
+    color: var(--charcoal);
+}
+
+/* Form Input Fields */
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: 1px solid var(--charcoal);
+    border-radius: 5px;
+    background-color: var(--white);
+    color: var(--charcoal);
+    font-family: inherit;
+    font-size: 1rem;
+}
+
+textarea {
+    resize: vertical;
+    min-height: 120px;
+}
+
+/* Accessibility and Keyboard Focus */
+a:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible,
+button:focus-visible {
+    outline: 3px solid var(--forest-green);
+    outline-offset: 3px;
+}
+
+nav a:focus-visible,
+footer a:focus-visible {
+    outline-color: var(--white);
+}
+
+/* Button Styling */
+button {
+    background-color: var(--forest-green);
+    color: var(--white);
+    border: 2px solid var(--forest-green);
+    padding: 12px 20px;
+    border-radius: 5px;
+    font-family: inherit;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    margin: 5px;
+}
+
+button:hover {
+    background-color: var(--charcoal);
+    border-color: var(--charcoal);
+}
+
+/* Reset Button */
+button[type="reset"] {
+    background-color: var(--white);
+    color: var(--forest-green);
+}
+
+button[type="reset"]:hover {
+    background-color: var(--cream);
+}
+
+/* Audio Styling */
+audio {
+    display: block;
+    width: 100%;
+    max-width: 600px;
+    margin: 20px auto;
+}
+
+/* Video Styling */
+video {
+    display: block;
+    width: 100%;
+    max-width: 700px;
+    height: auto;
+    margin: 20px auto;
+    border-radius: 10px;
+    background-color: var(--charcoal);
+}
+
+/* Footer */
+footer {
+    background-color: var(--forest-green);
+    color: var(--white);
+    text-align: center;
+    padding: 20px;
+    margin-top: auto;
+}
+
+footer p {
+    margin: 0;
+}
+
+footer a {
+    color: var(--white);
+}
+
+/* Responsive Design: Tablets and Computers */
+@media screen and (min-width: 768px) {
+
+    header {
+        padding: 35px 20px;
+    }
+
+    h1 {
+        font-size: 2.5rem;
+    }
+
+    h2 {
+        font-size: 2rem;
+    }
+
+    h3 {
+        font-size: 1.5rem;
+    }
+
+    /* Horizontal Navigation */
+    nav,
+    nav ul {
+        flex-direction: row;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 25px;
+    }
+
+    main {
+        padding: 35px;
+    }
+
+    section {
+        padding: 30px;
+        margin-bottom: 25px;
+    }
+
+    /* Featured Animal Flexbox Layout */
+    .animal {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+        align-items: center;
+        gap: 25px;
+    }
+
+    .animal figure {
+        flex: 0 1 300px;
+        margin: 0;
+    }
+
+    .animal p {
+        flex: 1 1 250px;
+    }
+
+    form {
+        padding: 30px;
+    }
+
+    fieldset {
+        padding: 25px;
+    }
+}
+
+/* Responsive Design: Larger Computers */
+@media screen and (min-width: 1200px) {
+
+    main {
+        max-width: 1100px;
+    }
+
+    section {
+        padding: 35px;
+    }
+
+    nav,
+    nav ul {
+        gap: 35px;
+    }
+}
