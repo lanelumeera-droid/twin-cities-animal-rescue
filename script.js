@@ -76,23 +76,33 @@ document.addEventListener("DOMContentLoaded", function () {
     contactForm.addEventListener("submit", function (event) {
         event.preventDefault();
 
-        if (name.value.trim() === "") {
-            alert("Please enter your name.");
-            name.focus();
-            return;
-        }
+     contactForm.querySelectorAll(".field-error").forEach(error => error.remove());
 
-        if (!email.value.includes("@")) {
-            alert("Please enter a valid email address.");
-            email.focus();
-            return;
-        }
+let valid = true;
 
-        if (message.value.trim() === "") {
-            alert("Please enter a message.");
-            message.focus();
-            return;
-        }
+function showError(field, text) {
+    const error = document.createElement("span");
+    error.className = "field-error";
+    error.style.color = "#b00020";
+    error.style.display = "block";
+    error.textContent = text;
+    field.after(error);
+    valid = false;
+}
+
+if (name.value.trim() === "") {
+    showError(name, "Please enter your full name.");
+}
+
+if (email.value.trim() === "" || !email.validity.valid) {
+    showError(email, "Please enter a valid email address.");
+}
+
+if (message.value.trim() === "") {
+    showError(message, "Please enter a message.");
+}
+
+if (!valid) return;
 
         alert("Thank you for contacting Twin Cities Animal Rescue!");
         contactForm.reset();
