@@ -102,6 +102,10 @@ if (message.value.trim() === "") {
     showError(message, "Please enter a message.");
 }
 
+if (subject.value === "") {
+    showError(subject, "Please select a reason for contact.");
+}
+
 if (!valid) return;
 
         alert("Thank you for contacting Twin Cities Animal Rescue!");
